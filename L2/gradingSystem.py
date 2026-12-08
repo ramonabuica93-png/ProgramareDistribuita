@@ -12,3 +12,4 @@ elif scor >= 60:
     print("Nota D")
 else:
     print("Nota F")
+ffff
